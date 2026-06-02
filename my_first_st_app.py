@@ -1,4 +1,11 @@
 import streamlit as st
+
+import google.genai as genai
+
+google_api_key = st.secrets["google"]["api_key"]
+
+client = genai.Client(api_key = google_api_key)
+
 st.title("Hello Streamlit!")
 st.text("A simple interactive app to collect your basic preference")
 
